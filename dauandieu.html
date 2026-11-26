@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dấu ấn Diêu</title>
+    <link rel="stylesheet" href="dauandieu.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap"
+    rel="stylesheet"
+  />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap"
+      rel="stylesheet" />
+  </head>
+    
+  <body>
+  <div class="page_top">
+    <nav>
+      <div class="nav_brand">
+        <a href="trangchu.html">
+        <span><img class="logo" src="../assets/logo.jpg" alt="logo"/></span>
+        <span>Trường THPT chuyên Nguyễn Quang Diêu</span>
+        </a>
+      </div>
+      <ul class="header_container">
+        <li><a href="gioithieu.html">Giới thiệu</a></li>
+        <li><a href="vanhoc.html">Văn học</a></li>
+        <li><a href="nghethuat.html">Nghệ thuật</a></li>
+        <li><a href="dauandieu.html">Dấu ấn Diêu</a></li>
+        <li><a id="login" href="dangnhap.html">Quản trị</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1 class="hero__title">Dấu ấn Diêu</h1>
+      <p class="hero__subtitle">Every photograph holds a memory</p>
+    </div>
+
+    <!-- <div class="cards-container"> -->
+      <!-- KHUNG 1: KỈ NIỆM LỚP 10T1 
+       <div class="note-card" onclick="window.location.href = '#lop-10t1'"> 
+         <img class="box-1" src="../assets/kiniem10t1.png" alt="kỉ niệm lớp 10T1"/> 
+         <button -->
+          <!-- class="btn-explore-1" 
+          onclick=" 
+            event.stopPropagation(); 
+             window.location.href = '#kham-pha-10t1'; -->
+          "
+        <!-- > -->
+          <!-- Khám phá -->
+        <!-- </button> -->
+      <!-- </div>  -->
+
+      <!-- KHUNG 2: KỈ NIỆM TỔ TOÁN
+       <div class="note-card" onclick="window.location.href = '#to-toan'">
+       <img class="box-2" src="../assets/kiniemath.png" alt="kỉ niệm tổ toán"/> -->
+        <!-- <button
+          class="btn-explore-2"
+          onclick="
+            event.stopPropagation();
+            window.location.href = '#kham-pha-to-toan';
+          "
+        >
+          Khám phá
+        </button> -->
+      <!-- </div>
+    </div>
+    </div>
+  </body>
+  <footer>
+    <br />
+    <p
+      style="
+        text-align: center;
+        padding: 20px;
+        background-color: #eecdeb;
+        margin: 0;
+        font-size: 30px;
+      "
+    >
+      Nguyễn Quang Diêu · 15 năm một chặng hành trình
+    </p>
+    <p
+      style="
+        text-align: center;
+        padding: 20px;
+        background-color: #eecdeb;
+        margin: 0;
+        font-size: 13px;
+      "
+    >
+      BẢO TÀNG KÝ ỨC SỐ
+    </p>
+  </footer> --> 
+     <div class="cards-container">
+        <!-- KHUNG 1: KỈ NIỆM LỚP 10T1 -->
+        <div class="note-card-1" data-group="10t1">
+          <img class="box-1" src="../assets/kiniem10t1.png" alt="kỉ niệm lớp 10T1" />
+          <button type="button" class="btn-explore-1" data-group="10t1">
+            Khám phá
+          </button>
+        </div>
+
+        <!-- KHUNG 2: KỈ NIỆM TỔ TOÁN -->
+        <div class="note-card-2" data-group="toan">
+          <img class="box-2" src="../assets/kiniemath.png" alt="kỉ niệm tổ toán" />
+          <button type="button" class="btn-explore-2" data-group="toan">
+            Khám phá
+          </button>
+        </div>
+      </div>
+    </div>
+      <!-- NỘI DUNG -->
+      <section class="memory-showcase" id="memoryShowcase">
+        <div class="memory-stage" id="memoryStage">
+          <h2 id="showcaseTitle" class="showcase-title"></h2>
+          <p id="showcaseMeta" class="showcase-meta"> </p>
+          <div class="memory-photos memory-grid" id="memoryPhotos"></div>
+        </div>
+
+        <aside class="timeline-panel">
+          <h3>SỰ KIỆN</h3>
+          <ul class="timeline-list" id="timelineList"></ul>
+        </aside>
+      </section>
+
+    <div>
+    <footer class="site-footer">
+      <p class="footer-main">
+        Nguyễn Quang Diêu · 15 năm một chặng hành trình
+      </p>
+      <p class="footer-sub">
+        BẢO TÀNG KÝ ỨC SỐ
+      </p>
+      
+    </footer>
+
+    <script src="dauandieu.js" defer></script>
+</html>
